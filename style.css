@@ -1,0 +1,55 @@
+.body{
+    margin: 0;
+    padding: 0;
+}
+#container{
+    border: 2px solid rgb(252, 252, 177);
+    width: 400px;
+    height: auto;
+    text-align: center;
+    margin: auto;
+    margin-top: 100px;
+    border-radius: 20px;
+    background-color: rgb(245, 245, 189);
+    color: yellowgreen;
+    /* border: none; */
+}
+#input{
+    width: 250px;
+    height: 26px;
+    border-radius: 4px;
+    border: 2px solid rgb(252, 252, 208);
+    border: none;
+    padding: 4px;
+}
+#btn{
+    height: 34px;
+    background-color: yellowgreen;
+    border-radius: 4px;
+    border: 2px solid yellowgreen;
+    border: none;
+}
+#list {
+    height: auto;
+    width: 298px;           
+    padding-left: 0;
+    margin-left: 50px;
+}
+.list-item {
+    height: 28px;
+    width: 100%;           
+    box-sizing: border-box; 
+    margin-top: 10px;
+    background: #f8f8f8;
+    padding: 5px 5px;
+    border-radius: 6px;
+    text-align: left;
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+}
+.del-btn{
+    border: none;
+    background-color: #f8f8f8;
+    color: rgb(145, 207, 19);
+} 
